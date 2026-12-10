@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verdane Estates</title>
+  <meta name="description" content="Browse houses, condos and apartments with checked listings, clear details and local agents.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Verdane Estates home">
+      <svg viewBox="0 0 28 34" fill="none" aria-hidden="true"><path d="M2 32V14C2 7 7.5 2 14 2s12 5 12 12v18" stroke="currentColor" stroke-width="2.2"/><path d="M8 32V15c0-3.6 2.7-6.5 6-6.5s6 2.9 6 6.5v17" stroke="currentColor" stroke-width="2.2" style="color:var(--copper)"/></svg>
+      Verdane Estates
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#why">Why Verdane</a>
+      <a href="#types">Property types</a>
+      <a href="#about">About</a>
+      <a class="btn btn-primary" href="listings.html">Browse listings</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="search">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Condos &middot; Houses &middot; Apartments</p>
+        <h1>Find the home that feels like <em>yours.</em></h1>
+        <p class="lede">Verdane Estates brings checked listings, honest details and local agents together, so you can compare places calmly and decide with confidence.</p>
+
+        <form class="finder" id="finder" aria-label="Find a property">
+          <div>
+            <span class="field-label" id="typeLabel">I'm looking for</span>
+            <div class="seg" role="group" aria-labelledby="typeLabel">
+              <button type="button" data-type="house" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>House</button>
+              <button type="button" data-type="condo" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M10 8h4M10 12h4M10 16h4"/></svg>Condo</button>
+              <button type="button" data-type="apartment" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="1"/><path d="M3 11h18M7 15h3M14 15h3M10 21v-3h4v3"/></svg>Apartment</button>
+            </div>
+          </div>
+          <div class="search-row">
+            <div class="grow">
+              <label class="field-label" for="loc">Where</label>
+              <input id="loc" type="text" placeholder="City or neighborhood" autocomplete="off">
+            </div>
+            <button class="btn btn-primary" type="submit" id="go" style="align-self:flex-end">Search houses</button>
+          </div>
+        </form>
+
+        <div class="assure">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Every listing checked by our team</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No account needed to browse</span>
+        </div>
+      </div>
+
+      <div class="arch-wrap">
+        <figure class="arch" aria-label="Illustration of the selected home type">
+          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Stylized illustration of a home">
+            <defs>
+              <pattern id="winTower" x="130" y="125" width="22" height="28" patternUnits="userSpaceOnUse"><rect x="6" y="6" width="10" height="15" class="s-glow"/></pattern>
+              <pattern id="winTower2" x="248" y="235" width="20" height="26" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="10" height="14" class="s-glow"/></pattern>
+              <pattern id="winApt" x="60" y="238" width="70" height="55" patternUnits="userSpaceOnUse"><rect x="17" y="8" width="36" height="28" class="s-glow"/><rect x="11" y="37" width="48" height="5" class="s-dark"/></pattern>
+            </defs>
+            <rect width="400" height="500" class="s-sky"/>
+            <circle cx="304" cy="128" r="46" class="s-sun" opacity=".9"/>
+            <g class="scene is-on" data-scene="house">
+              <rect x="0" y="430" width="400" height="70" class="s-ground"/>
+              <rect x="262" y="196" width="24" height="60" class="s-dark"/>
+              <polygon points="66,280 200,186 334,280" class="s-dark"/>
+              <rect x="90" y="272" width="220" height="158" class="s-main"/>
+              <rect x="178" y="340" width="44" height="90" class="s-dark"/>
+              <rect x="110" y="300" width="46" height="46" class="s-glow"/>
+              <rect x="244" y="300" width="46" height="46" class="s-glow"/>
+              <path d="M133 300v46M110 323h46M267 300v46M244 323h46" class="s-line" fill="none"/>
+              <polygon points="168,430 232,430 258,500 142,500" class="s-sun" opacity=".6"/>
+              <circle cx="46" cy="378" r="38" class="s-leaf"/><rect x="42" y="398" width="8" height="34" class="s-dark"/>
+              <circle cx="358" cy="396" r="28" class="s-leaf"/><rect x="354" y="410" width="8" height="22" class="s-dark"/>
+            </g>
+            <g class="scene" data-scene="condo">
+              <rect x="0" y="430" width="400" height="70" class="s-ground"/>
+              <rect x="176" y="84" width="3" height="26" class="s-dark"/>
+              <rect x="158" y="106" width="40" height="14" class="s-dark"/>
+              <rect x="120" y="118" width="116" height="312" class="s-main"/>
+              <rect x="130" y="125" width="96" height="294" fill="url(#winTower)"/>
+              <rect x="240" y="226" width="84" height="204" class="s-dark"/>
+              <rect x="248" y="235" width="68" height="182" fill="url(#winTower2)"/>
+              <rect x="60" y="390" width="280" height="40" class="s-dark"/>
+              <rect x="164" y="396" width="48" height="34" class="s-glow"/>
+              <circle cx="44" cy="400" r="26" class="s-leaf"/><rect x="40" y="412" width="8" height="20" class="s-dark"/>
+              <circle cx="360" cy="404" r="22" class="s-leaf"/><rect x="356" y="414" width="8" height="18" class="s-dark"/>
+            </g>
+            <g class="scene" data-scene="apartment">
+              <rect x="0" y="430" width="400" height="70" class="s-ground"/>
+              <rect x="50" y="206" width="300" height="16" class="s-dark"/>
+              <rect x="60" y="222" width="280" height="208" class="s-main"/>
+              <rect x="60" y="238" width="280" height="165" fill="url(#winApt)"/>
+              <rect x="174" y="398" width="52" height="32" class="s-dark"/>
+              <rect x="182" y="404" width="36" height="26" class="s-glow"/>
+              <circle cx="32" cy="396" r="28" class="s-leaf"/><rect x="28" y="410" width="8" height="22" class="s-dark"/>
+              <circle cx="372" cy="400" r="24" class="s-leaf"/><rect x="368" y="412" width="8" height="20" class="s-dark"/>
+            </g>
+          </svg>
+        </figure>
+        <div class="cap" aria-live="polite">
+          <span class="eyebrow">Sample listing</span>
+          <strong id="capTitle">Family house, 3 bedrooms</strong>
+          <span class="meta" id="capMeta">Garden, 2-car parking, quiet street</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What you get</p>
+        <h2>One place to look, compare and decide.</h2>
+        <p>Verdane Estates is a property listing site for people who want clear information before they book a single viewing.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8-7.5 9.5-4.3-1.5-7.500-4.800-7.500-9.500V6z"/><path d="M9 12l2.200 2.200L15.500 10"/></svg></div>
+          <h3>Listings we check</h3>
+          <p>Photos, floor areas and prices are reviewed before a listing goes live, and owners update them when something changes.</p>
+        </article>
+        <article class="why-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="7.500" height="14" rx="1.500"/><rect x="13.500" y="5" width="7.500" height="14" rx="1.500"/><path d="M6.500 10h.01M17 10h.01M5.500 14h2M16 14h2"/></svg></div>
+          <h3>Compare side by side</h3>
+          <p>Save homes and line them up on size, cost, location and monthly fees, so the differences are easy to see.</p>
+        </article>
+        <article class="why-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v11H10l-4.500 3.500v-3.500H4z"/><path d="M8 10h8M8 13h5"/></svg></div>
+          <h3>Local agents on call</h3>
+          <p>Ask a question, request a viewing or get a second opinion from an agent who knows the neighborhood.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="types" id="types">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Property types</p>
+        <h2>Start with the kind of home you want.</h2>
+        <p>Each type suits a different stage of life. Pick one to set up your search.</p>
+      </div>
+      <div class="type-grid">
+        <article class="type-card">
+          <svg class="big" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24 24 8l18 16"/><path d="M10 22v18h28V22"/><path d="M20 40V28h8v12"/></svg>
+          <h3>Houses</h3>
+          <p>Space to spread out, with a yard, a driveway and no shared walls.</p>
+          <ul><li>Private lot and parking</li><li>More space, more upkeep</li><li>Good for growing households</li></ul>
+          <a class="btn btn-ghost" href="listings.html?type=house">Browse houses</a>
+        </article>
+        <article class="type-card">
+          <svg class="big" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="6" width="20" height="36" rx="1"/><path d="M20 14h8M20 22h8M20 30h8M10 42h28"/></svg>
+          <h3>Condos</h3>
+          <p>Owned units in a managed building, usually close to work and daily errands.</p>
+          <ul><li>Shared amenities and security</li><li>Monthly association dues</li><li>Often near business districts</li></ul>
+          <a class="btn btn-ghost" href="listings.html?type=condo">Browse condos</a>
+        </article>
+        <article class="type-card">
+          <svg class="big" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="32" height="28" rx="1"/><path d="M14 24h6M28 24h6M14 34h6M28 34h6M20 42v-6h8v6"/></svg>
+          <h3>Apartments</h3>
+          <p>Flexible rentals for settling in quickly, from studios to family-sized units.</p>
+          <ul><li>Flexible lease terms</li><li>Lower upfront cost</li><li>Furnished and unfurnished options</li></ul>
+          <a class="btn btn-ghost" href="listings.html?type=apartment">Browse apartments</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>About Verdane Estates</h2>
+        </div>
+        <div class="about-copy">
+          <p>We started Verdane Estates because finding a home shouldn't feel like guesswork.</p>
+          <p>Too many listings hide the details that matter: the monthly fees, the real floor area, how old the photos are. We ask for those details up front, check them, and show them in the same layout on every listing.</p>
+          <p>Our team is made up of agents, designers and engineers who have all searched for a place themselves. We build the site we wished we had.</p>
+        </div>
+      </div>
+      <dl class="principles">
+        <div><dt>Clear before clever</dt><dd>Plain language and complete details on every listing.</dd></div>
+        <div><dt>Checked before posted</dt><dd>A person reviews each listing before anyone sees it.</dd></div>
+        <div><dt>Local by default</dt><dd>Agents who live and work in the areas they cover.</dd></div>
+      </dl>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>Years helping people find homes</span></div>
+        <div class="stat"><b>4,800+</b><span>Homes matched with new owners and tenants</span></div>
+        <div class="stat"><b>96%</b><span>Of clients would recommend us</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="ctaTitle">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="ctaTitle">Ready when you are.</h2>
+        <p>Choose a property type, add a location and see what's available today.</p>
+      </div>
+      <a class="btn btn-light" href="#search">Start searching</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>&copy; 2026 Verdane Estates. hello@verdane.example</p>
+    <nav aria-label="Footer"><a href="listings.html">Listings</a><a href="#why">Why Verdane</a><a href="#types">Property types</a><a href="#about">About</a></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
