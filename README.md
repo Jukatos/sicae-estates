@@ -1,4 +1,4 @@
-# Verdane Estates
+# Sicae's Estates
 
 A personal project: a property search website where users can find houses, condos, and apartments in the Philippines.
 
@@ -22,10 +22,10 @@ Make sure you have [Node.js](https://nodejs.org/) installed.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR-USERNAME/verdane-estates.git
+git clone https://github.com/YOUR-USERNAME/Sicae-s-Estates.git
 
 # Go into the project folder
-cd verdane-estates
+cd sicae-estates
 
 # Install dependencies
 npm install
